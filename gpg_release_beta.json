@@ -1886,6 +1886,17 @@
                     "path": "HPE-26.11.949.1-CIP.exe"
                 }
             }
+        },
+        {
+            "cohortname": "2026-11.d Experiment",
+            "latest": "26.11.1167.1",
+            "versions": {
+                "26.11.1167.1": {
+                    "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/klzugxck5y4nupdhemkeyapk3q_26.11.1167.1/-47b07d71-505d-4665-afd4-4972a30c6530-_26.11.1167.1_all_l3ypvfafz23kayzjmky4paluvu.crx3",
+                    "sha256": "a6f26e4fb0f50984a7d5d9196d84e4acda7adc41098baaf4b578524d0b9c9dbe",
+                    "path": "HPE-26.11.1167.1-CIP.exe"
+                }
+            }
         }
     ]
 }
