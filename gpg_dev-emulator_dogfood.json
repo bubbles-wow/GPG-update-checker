@@ -4,7 +4,7 @@
     "channels": [
         {
             "cohortname": "Dogfood",
-            "latest": "26.11.1167.1",
+            "latest": "26.12.398.0",
             "versions": {
                 "23.1.1301.0": {
                     "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/mrtudwyj3ugm667wjbwaqxsnpy_23.1.1301.0/-c601e9a4-03b0-4188-843e-80058bf16ef9-_23.1.1301.0_all_acl5adhgxqb3zp6dwknlckaxwp3a.crx3",
@@ -380,6 +380,11 @@
                     "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/adj24itanke3c7wa55imnxe3a7hq_26.11.1167.1/-c601e9a4-03b0-4188-843e-80058bf16ef9-_26.11.1167.1_all_dnr7cl5h46jyog4fdxhngmizxe.crx3",
                     "sha256": "d6ea3c33572134fba242f3833fac4628e62966f9e71869aa5083439b3ceecb6e",
                     "path": "HPE-26.11.1167.1-CIP_3pdev_prod.exe"
+                },
+                "26.12.398.0": {
+                    "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/b23yj3embjk6u5qlesaes346qe_26.12.398.0/-c601e9a4-03b0-4188-843e-80058bf16ef9-_26.12.398.0_all_ad2agd7teca5cpietcgnd5kdjfda.crx3",
+                    "sha256": "2584dd0a019bcea86f9f6344ae971e25e2e295ed1c449b6bf212b9ca6ff1ffd2",
+                    "path": "HPE-26.12.398.0-CIP_3pdev_prod.exe"
                 }
             }
         }
