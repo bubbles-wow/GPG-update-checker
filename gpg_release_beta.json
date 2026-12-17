@@ -4,7 +4,7 @@
     "channels": [
         {
             "cohortname": "Public_Beta",
-            "latest": "26.12.154.0",
+            "latest": "26.12.154.2",
             "versions": {
                 "23.2.1228.14": {
                     "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/buu5xd7zis7cx4z7obwknniju4_23.2.1228.14/-47b07d71-505d-4665-afd4-4972a30c6530-_23.2.1228.14_all_cc7evq2jtnyvf2sd4l465an3sm.crx3",
@@ -501,6 +501,11 @@
                     "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/acvz2tdxlsbfwl24uqvy4wlect2a_26.12.154.0/-47b07d71-505d-4665-afd4-4972a30c6530-_26.12.154.0_all_eu2finylv6umdmmkbd5sz7ejfe.crx3",
                     "sha256": "4444da1f983c6143e72062e225bb1add5660f0d3ca76f379e29c41d6dc675145",
                     "path": "HPE-26.12.154.0-CIP.exe"
+                },
+                "26.12.154.2": {
+                    "url": "http://edgedl.me.gvt1.com/edgedl/release2/Play/b65hnlcygi3z5vfhnj7v7ds3fy_26.12.154.2/-47b07d71-505d-4665-afd4-4972a30c6530-_26.12.154.2_all_adklgjvhjp5mxnudwsppwsird33q.crx3",
+                    "sha256": "c5b25127a796d0cef44ce081f34f265e1ef330e911d444028def5ec1b42d9cde",
+                    "path": "HPE-26.12.154.2-CIP.exe"
                 }
             }
         },
